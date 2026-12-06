@@ -1,0 +1,7 @@
+video,target,variant,top1,top1_score,target_score,correct,top3
+bowling.mp4,bowling,original,bowling,0.9999996423721313,0.9999996423721313,1,bowling | playing violin | juggling balls
+bowling.mp4,bowling,shuffled,bowling,0.9999638795852661,0.9999638795852661,1,bowling | playing violin | hula hooping
+bowling.mp4,bowling,frozen,bowling,0.9999892711639404,0.9999892711639404,1,bowling | playing cello | playing violin
+archery.mp4,archery,original,archery,0.7679767608642578,0.7679767608642578,1,archery | abseiling | throwing axe
+archery.mp4,archery,shuffled,abseiling,0.24857723712921143,0.11489573866128922,0,abseiling | trimming trees | chopping wood
+archery.mp4,archery,frozen,archery,0.5302820205688477,0.5302820205688477,1,archery | trimming trees | abseiling
